@@ -1,0 +1,5 @@
+{
+    "files.autoSaveDelay": 10,
+    "autoAiGitCommit.autoStart": true,
+    "autoAiGitCommit.commitDelay": 30
+}
